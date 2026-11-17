@@ -482,11 +482,107 @@
       "sha256": "dae9c9d91919a15c3bf226538a5dc2bab1bc108d685bdaea3232979cc100de53"
     },
     {
+      "id": "alumnisansinlineone",
+      "file": "assets/fonts/alumnisansinlineone/font.ttf",
+      "licenseFile": "assets/fonts/alumnisansinlineone/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/alumnisansinlineone/AlumniSansInlineOne-Regular.ttf",
+      "bytes": 133088,
+      "sha256": "e77a9db5e63f9316840cab59d1364cd40334d6cd441c0b43fe2a18b2521e0e7e"
+    },
+    {
+      "id": "alumnisanspinstripe",
+      "file": "assets/fonts/alumnisanspinstripe/font.ttf",
+      "licenseFile": "assets/fonts/alumnisanspinstripe/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/alumnisanspinstripe/AlumniSansPinstripe-Regular.ttf",
+      "bytes": 104716,
+      "sha256": "c00bc8d641f2ddc444bbb9a07125f4eb1e6eda0384a896196ad0c7be0a9cfeea"
+    },
+    {
+      "id": "alumnisanssc",
+      "file": "assets/fonts/alumnisanssc/font.ttf",
+      "licenseFile": "assets/fonts/alumnisanssc/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/alumnisanssc/AlumniSansSC-Italic[wght].ttf",
+      "bytes": 130528,
+      "sha256": "62b490f2ee301d2dda0554f4bfc68ac8ab905d89762716702391a49174554a26"
+    },
+    {
+      "id": "alyamama",
+      "file": "assets/fonts/alyamama/font.ttf",
+      "licenseFile": "assets/fonts/alyamama/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/alyamama/Alyamama[wght].ttf",
+      "bytes": 220572,
+      "sha256": "f09eb4ad2eaf1b0a7c990cb9b3b7658414405804d74775269fdddc25efdb1883"
+    },
+    {
+      "id": "amarante",
+      "file": "assets/fonts/amarante/font.ttf",
+      "licenseFile": "assets/fonts/amarante/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/amarante/Amarante-Regular.ttf",
+      "bytes": 148116,
+      "sha256": "de5eb7cc2b13632fe3f9fedbe4dc34571a76758cfb52b71fdace8fc4a7638a2f"
+    },
+    {
+      "id": "amaranth",
+      "file": "assets/fonts/amaranth/font.ttf",
+      "licenseFile": "assets/fonts/amaranth/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/amaranth/Amaranth-Regular.ttf",
+      "bytes": 79036,
+      "sha256": "49d60587db044af5158afe373bfa6204d8dcce647ccd4f1f1c61f560980554ec"
+    },
+    {
+      "id": "amarna",
+      "file": "assets/fonts/amarna/font.ttf",
+      "licenseFile": "assets/fonts/amarna/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/amarna/Amarna-Italic[wght].ttf",
+      "bytes": 68372,
+      "sha256": "b5ef66a2439aec16199373c0feef9f8261f5800eb0514a556576c112309ce3c7"
+    },
+    {
+      "id": "amaticsc",
+      "file": "assets/fonts/amaticsc/font.ttf",
+      "licenseFile": "assets/fonts/amaticsc/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/amaticsc/AmaticSC-Regular.ttf",
+      "bytes": 151624,
+      "sha256": "513a76f96d39a5366bd27c258674aaea35ee51c42b8f3060387f74649ee8c8aa"
+    },
+    {
+      "id": "amethysta",
+      "file": "assets/fonts/amethysta/font.ttf",
+      "licenseFile": "assets/fonts/amethysta/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/amethysta/Amethysta-Regular.ttf",
+      "bytes": 66348,
+      "sha256": "5e192003ec8b95595c27737e2a2bb3c9db2e468b24b572a9183b2f0003143f1c"
+    },
+    {
+      "id": "amiko",
+      "file": "assets/fonts/amiko/font.ttf",
+      "licenseFile": "assets/fonts/amiko/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/amiko/Amiko-Regular.ttf",
+      "bytes": 192880,
+      "sha256": "402d4d96034762fee68518fd95b778cf6a9d70cab838fa1a817cb783d39639a4"
+    },
+    {
       "id": "amiri",
       "file": "assets/fonts/amiri/font.ttf",
       "licenseFile": "assets/fonts/amiri/OFL.txt",
       "source": "https://github.com/google/fonts/blob/main/ofl/amiri/Amiri-Regular.ttf",
       "bytes": 431116
+    },
+    {
+      "id": "amiriquran",
+      "file": "assets/fonts/amiriquran/font.ttf",
+      "licenseFile": "assets/fonts/amiriquran/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/amiriquran/AmiriQuran-Regular.ttf",
+      "bytes": 136920,
+      "sha256": "e2a47644762d16bdfb6d33e0d8db8c6ff30beae84150ef5a705316bbd829455c"
+    },
+    {
+      "id": "amita",
+      "file": "assets/fonts/amita/font.ttf",
+      "licenseFile": "assets/fonts/amita/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/amita/Amita-Regular.ttf",
+      "bytes": 215672,
+      "sha256": "551369ea6a8caeaa9d2dc31719564ba2379a445d16e6994bc7adbf9446a2b63d"
     },
     {
       "id": "cairo",
