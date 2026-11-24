@@ -585,6 +585,102 @@
       "sha256": "551369ea6a8caeaa9d2dc31719564ba2379a445d16e6994bc7adbf9446a2b63d"
     },
     {
+      "id": "amstelvaralpha",
+      "file": "assets/fonts/amstelvaralpha/font.ttf",
+      "licenseFile": "assets/fonts/amstelvaralpha/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/amstelvaralpha/AmstelvarAlpha-VF.ttf",
+      "bytes": 128312,
+      "sha256": "8064db0a8d839ae41296252291acb8e4deffab64dddfb55485b0180420568626"
+    },
+    {
+      "id": "anaheim",
+      "file": "assets/fonts/anaheim/font.ttf",
+      "licenseFile": "assets/fonts/anaheim/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/anaheim/Anaheim[wght].ttf",
+      "bytes": 114604,
+      "sha256": "4dcf9445d6d6791377da5079771ef565abf19a1d93869d6a46dcd5341944a058"
+    },
+    {
+      "id": "ancizarsans",
+      "file": "assets/fonts/ancizarsans/font.ttf",
+      "licenseFile": "assets/fonts/ancizarsans/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/ancizarsans/AncizarSans-Italic[wght].ttf",
+      "bytes": 178372,
+      "sha256": "834be8cfccb25c8fdec55908fdbfb3fe682de616688e10e502e22c29ecd5933d"
+    },
+    {
+      "id": "ancizarserif",
+      "file": "assets/fonts/ancizarserif/font.ttf",
+      "licenseFile": "assets/fonts/ancizarserif/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/ancizarserif/AncizarSerif-Italic[wght].ttf",
+      "bytes": 197960,
+      "sha256": "b30f075790e14795508a42dda7b8f6269509e15a13a4c653b3665662bdfbf45c"
+    },
+    {
+      "id": "andadapro",
+      "file": "assets/fonts/andadapro/font.ttf",
+      "licenseFile": "assets/fonts/andadapro/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/andadapro/AndadaPro-Italic[wght].ttf",
+      "bytes": 268388,
+      "sha256": "8544abeadeeda80d70201f444621678ede1aeb140a96d26cd7113bda771ef831"
+    },
+    {
+      "id": "andika",
+      "file": "assets/fonts/andika/font.ttf",
+      "licenseFile": "assets/fonts/andika/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/andika/Andika-Regular.ttf",
+      "bytes": 669828,
+      "sha256": "202b96b1f174a4a43baefe885b40dacacb81786755efd08ed4b7704e79c45515"
+    },
+    {
+      "id": "anekbangla",
+      "file": "assets/fonts/anekbangla/font.ttf",
+      "licenseFile": "assets/fonts/anekbangla/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/anekbangla/AnekBangla[wdth,wght].ttf",
+      "bytes": 1344456,
+      "sha256": "8b4ec2eaf7400ea9903718a4addf3135475292e6e0b04db7735d0f999289d919"
+    },
+    {
+      "id": "anekdevanagari",
+      "file": "assets/fonts/anekdevanagari/font.ttf",
+      "licenseFile": "assets/fonts/anekdevanagari/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/anekdevanagari/AnekDevanagari[wdth,wght].ttf",
+      "bytes": 2190532,
+      "sha256": "b88cf0ff5705599b2f16fce4ba9ce2029f76106dd24f0419976c417d89f20888"
+    },
+    {
+      "id": "anekgujarati",
+      "file": "assets/fonts/anekgujarati/font.ttf",
+      "licenseFile": "assets/fonts/anekgujarati/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/anekgujarati/AnekGujarati[wdth,wght].ttf",
+      "bytes": 1621452,
+      "sha256": "7d68cf90804e69cd23717f9f5485f4ac10b660096ab0b406e86f32e09d96029b"
+    },
+    {
+      "id": "anekgurmukhi",
+      "file": "assets/fonts/anekgurmukhi/font.ttf",
+      "licenseFile": "assets/fonts/anekgurmukhi/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/anekgurmukhi/AnekGurmukhi[wdth,wght].ttf",
+      "bytes": 357420,
+      "sha256": "40d72129eb332d7c4fafd25e80a30d2ac11f45e14a1660d6f7bacbf9c800d7d5"
+    },
+    {
+      "id": "anekkannada",
+      "file": "assets/fonts/anekkannada/font.ttf",
+      "licenseFile": "assets/fonts/anekkannada/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/anekkannada/AnekKannada[wdth,wght].ttf",
+      "bytes": 1346860,
+      "sha256": "6808783ecb95edd948c928ff394953256eed78bdb71dd1fd96eccaa4da05a330"
+    },
+    {
+      "id": "aneklatin",
+      "file": "assets/fonts/aneklatin/font.ttf",
+      "licenseFile": "assets/fonts/aneklatin/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/aneklatin/AnekLatin[wdth,wght].ttf",
+      "bytes": 404880,
+      "sha256": "ef7077abf2166add6ab6a64b4a4a4407859bf4f9e5b9058b51ac01ada136b295"
+    },
+    {
       "id": "cairo",
       "file": "assets/fonts/cairo/font.ttf",
       "licenseFile": "assets/fonts/cairo/OFL.txt",
