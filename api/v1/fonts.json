@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "version": "0.4.0",
-  "generatedAt": "2026-11-23",
+  "generatedAt": "2026-11-30",
   "notice": "Licensed font references, not a promise of local font binaries. Rights must be verified upstream.",
-  "total": 2113,
+  "total": 2114,
   "fonts": [
     {
       "id": "42dotsans",
@@ -4538,6 +4538,20 @@
       "provider": "google-fonts",
       "license": "OFL-1.1",
       "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/calsans/OFL.txt"
+    },
+    {
+      "id": "calsanstextui",
+      "name": "Calsanstextui",
+      "scripts": [],
+      "category": "unclassified",
+      "groups": [
+        "google-fonts"
+      ],
+      "source": "https://github.com/google/fonts/tree/main/ofl/calsanstextui",
+      "cssFamily": "Calsanstextui",
+      "provider": "google-fonts",
+      "license": "OFL-1.1",
+      "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/calsanstextui/OFL.txt"
     },
     {
       "id": "cambay",
