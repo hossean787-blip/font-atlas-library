@@ -681,6 +681,102 @@
       "sha256": "ef7077abf2166add6ab6a64b4a4a4407859bf4f9e5b9058b51ac01ada136b295"
     },
     {
+      "id": "averialibre",
+      "file": "assets/fonts/averialibre/font.ttf",
+      "licenseFile": "assets/fonts/averialibre/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/averialibre/AveriaLibre-Regular.ttf",
+      "bytes": 108424,
+      "sha256": "3dda695e06012f89b39eaccd77fbbcf22133a17b00ce5ddf3e4e9a996546b865"
+    },
+    {
+      "id": "averiasanslibre",
+      "file": "assets/fonts/averiasanslibre/font.ttf",
+      "licenseFile": "assets/fonts/averiasanslibre/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/averiasanslibre/AveriaSansLibre-Regular.ttf",
+      "bytes": 108320,
+      "sha256": "834a9a8ef3a37da0165274d0345836b430e54ef15e6ebf070ae7c5805034efbc"
+    },
+    {
+      "id": "averiaseriflibre",
+      "file": "assets/fonts/averiaseriflibre/font.ttf",
+      "licenseFile": "assets/fonts/averiaseriflibre/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/averiaseriflibre/AveriaSerifLibre-Regular.ttf",
+      "bytes": 109948,
+      "sha256": "c64545bce66be1d737832337c1188015f9acacc5230ccbeb4ce646a0eaa252da"
+    },
+    {
+      "id": "azeretmono",
+      "file": "assets/fonts/azeretmono/font.ttf",
+      "licenseFile": "assets/fonts/azeretmono/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/azeretmono/AzeretMono-Italic[wght].ttf",
+      "bytes": 112284,
+      "sha256": "d8fef266d11964b6420c89ebb76706a00afa31c80e58d0510db928a65a05de45"
+    },
+    {
+      "id": "b612",
+      "file": "assets/fonts/b612/font.ttf",
+      "licenseFile": "assets/fonts/b612/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/b612/B612-Regular.ttf",
+      "bytes": 153192,
+      "sha256": "139dce659100a83bf95b48474696e448bee95631ef84fd3d0437ced2bf33cf73"
+    },
+    {
+      "id": "b612mono",
+      "file": "assets/fonts/b612mono/font.ttf",
+      "licenseFile": "assets/fonts/b612mono/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/b612mono/B612Mono-Regular.ttf",
+      "bytes": 140292,
+      "sha256": "b98cb96cc8a6206dae08c063d60902df7e6d40f86139ebdb97256704253c9c69"
+    },
+    {
+      "id": "babylonica",
+      "file": "assets/fonts/babylonica/font.ttf",
+      "licenseFile": "assets/fonts/babylonica/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/babylonica/Babylonica-Regular.ttf",
+      "bytes": 498620,
+      "sha256": "d033b18ba66881e0f066ebc66b457944e0dc51e981f9be61c8365d4bcfdb165c"
+    },
+    {
+      "id": "bacasimeantique",
+      "file": "assets/fonts/bacasimeantique/font.ttf",
+      "licenseFile": "assets/fonts/bacasimeantique/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bacasimeantique/BacasimeAntique-Regular.ttf",
+      "bytes": 30848,
+      "sha256": "7dac1e5f979df3deb933453ed8584a39099a38889d109c1384db1b8bab5f7d28"
+    },
+    {
+      "id": "badeendisplay",
+      "file": "assets/fonts/badeendisplay/font.ttf",
+      "licenseFile": "assets/fonts/badeendisplay/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/badeendisplay/BadeenDisplay-Regular.ttf",
+      "bytes": 78908,
+      "sha256": "274805b3ee44f9b45a99bdcecf25cd44944c0a81f6cf8086b5cf30d00e860537"
+    },
+    {
+      "id": "badscript",
+      "file": "assets/fonts/badscript/font.ttf",
+      "licenseFile": "assets/fonts/badscript/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/badscript/BadScript-Regular.ttf",
+      "bytes": 184216,
+      "sha256": "40ec737eee65ec4efbc24ae636fa31d7d84d1ccca83ab54cd555edb72cb3eaf0"
+    },
+    {
+      "id": "bagelfatone",
+      "file": "assets/fonts/bagelfatone/font.ttf",
+      "licenseFile": "assets/fonts/bagelfatone/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bagelfatone/BagelFatOne-Regular.ttf",
+      "bytes": 1585984,
+      "sha256": "9286944032c5a9b20ad70940105417beae14013e0b4f5fc292425afdc4330245"
+    },
+    {
+      "id": "bahiana",
+      "file": "assets/fonts/bahiana/font.ttf",
+      "licenseFile": "assets/fonts/bahiana/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bahiana/Bahiana-Regular.ttf",
+      "bytes": 85984,
+      "sha256": "75760e955339cd70012c8bd9577d373f8bdd4256a73f571f61a42f58ea26fe9c"
+    },
+    {
       "id": "cairo",
       "file": "assets/fonts/cairo/font.ttf",
       "licenseFile": "assets/fonts/cairo/OFL.txt",
