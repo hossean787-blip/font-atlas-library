@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "version": "0.4.0",
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-14",
   "notice": "Licensed font references, not a promise of local font binaries. Rights must be verified upstream.",
-  "total": 2114,
+  "total": 2120,
   "fonts": [
     {
       "id": "42dotsans",
@@ -9072,6 +9072,62 @@
       "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/googlesansflex/OFL.txt"
     },
     {
+      "id": "googlesansgurage",
+      "name": "Googlesansgurage",
+      "scripts": [],
+      "category": "unclassified",
+      "groups": [
+        "google-fonts"
+      ],
+      "source": "https://github.com/google/fonts/tree/main/ofl/googlesansgurage",
+      "cssFamily": "Googlesansgurage",
+      "provider": "google-fonts",
+      "license": "OFL-1.1",
+      "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/googlesansgurage/OFL.txt"
+    },
+    {
+      "id": "googlesanskhmerloopless",
+      "name": "Googlesanskhmerloopless",
+      "scripts": [],
+      "category": "unclassified",
+      "groups": [
+        "google-fonts"
+      ],
+      "source": "https://github.com/google/fonts/tree/main/ofl/googlesanskhmerloopless",
+      "cssFamily": "Googlesanskhmerloopless",
+      "provider": "google-fonts",
+      "license": "OFL-1.1",
+      "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/googlesanskhmerloopless/OFL.txt"
+    },
+    {
+      "id": "googlesanslaoloopless",
+      "name": "Googlesanslaoloopless",
+      "scripts": [],
+      "category": "unclassified",
+      "groups": [
+        "google-fonts"
+      ],
+      "source": "https://github.com/google/fonts/tree/main/ofl/googlesanslaoloopless",
+      "cssFamily": "Googlesanslaoloopless",
+      "provider": "google-fonts",
+      "license": "OFL-1.1",
+      "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/googlesanslaoloopless/OFL.txt"
+    },
+    {
+      "id": "googlesansthailoopless",
+      "name": "Googlesansthailoopless",
+      "scripts": [],
+      "category": "unclassified",
+      "groups": [
+        "google-fonts"
+      ],
+      "source": "https://github.com/google/fonts/tree/main/ofl/googlesansthailoopless",
+      "cssFamily": "Googlesansthailoopless",
+      "provider": "google-fonts",
+      "license": "OFL-1.1",
+      "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/googlesansthailoopless/OFL.txt"
+    },
+    {
       "id": "gorditas",
       "name": "Gorditas",
       "scripts": [],
@@ -14534,6 +14590,20 @@
       "provider": "google-fonts",
       "license": "OFL-1.1",
       "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/metrophobic/OFL.txt"
+    },
+    {
+      "id": "metropolitanline",
+      "name": "Metropolitanline",
+      "scripts": [],
+      "category": "unclassified",
+      "groups": [
+        "google-fonts"
+      ],
+      "source": "https://github.com/google/fonts/tree/main/ofl/metropolitanline",
+      "cssFamily": "Metropolitanline",
+      "provider": "google-fonts",
+      "license": "OFL-1.1",
+      "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/metropolitanline/OFL.txt"
     },
     {
       "id": "miama",
@@ -25909,6 +25979,20 @@
       "provider": "google-fonts",
       "license": "OFL-1.1",
       "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/sirivennela/OFL.txt"
+    },
+    {
+      "id": "sistype",
+      "name": "Sistype",
+      "scripts": [],
+      "category": "unclassified",
+      "groups": [
+        "google-fonts"
+      ],
+      "source": "https://github.com/google/fonts/tree/main/ofl/sistype",
+      "cssFamily": "Sistype",
+      "provider": "google-fonts",
+      "license": "OFL-1.1",
+      "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/sistype/OFL.txt"
     },
     {
       "id": "sitara",
