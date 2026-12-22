@@ -777,6 +777,102 @@
       "sha256": "75760e955339cd70012c8bd9577d373f8bdd4256a73f571f61a42f58ea26fe9c"
     },
     {
+      "id": "bigshouldersdisplay",
+      "file": "assets/fonts/bigshouldersdisplay/font.ttf",
+      "licenseFile": "assets/fonts/bigshouldersdisplay/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bigshouldersdisplay/BigShouldersDisplay[wght].ttf",
+      "bytes": 219532,
+      "sha256": "60e208dc276a1c35fc5b62e94f9fb959c40c11783a9eb7548175c14b1fbeb720"
+    },
+    {
+      "id": "bigshouldersdisplaysc",
+      "file": "assets/fonts/bigshouldersdisplaysc/font.ttf",
+      "licenseFile": "assets/fonts/bigshouldersdisplaysc/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bigshouldersdisplaysc/BigShouldersDisplaySC[wght].ttf",
+      "bytes": 200020,
+      "sha256": "919c655b8fcfffcb633f75a8c018d386d16f7d08365c86ed7560709dff3bfbd8"
+    },
+    {
+      "id": "bigshouldersinline",
+      "file": "assets/fonts/bigshouldersinline/font.ttf",
+      "licenseFile": "assets/fonts/bigshouldersinline/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bigshouldersinline/BigShouldersInline[opsz,wght].ttf",
+      "bytes": 642132,
+      "sha256": "417c1d07898a6648faa9e3a95d7302aa44ee614e2236a2b336e16922569d1fa3"
+    },
+    {
+      "id": "bigshouldersinlinedisplay",
+      "file": "assets/fonts/bigshouldersinlinedisplay/font.ttf",
+      "licenseFile": "assets/fonts/bigshouldersinlinedisplay/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bigshouldersinlinedisplay/BigShouldersInlineDisplay[wght].ttf",
+      "bytes": 420084,
+      "sha256": "b0b18de4605db4fb9f8eb54c00e893e80342faa8f0e95b78126474cc32cbdf62"
+    },
+    {
+      "id": "bigshouldersinlinedisplaysc",
+      "file": "assets/fonts/bigshouldersinlinedisplaysc/font.ttf",
+      "licenseFile": "assets/fonts/bigshouldersinlinedisplaysc/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bigshouldersinlinedisplaysc/BigShouldersInlineDisplaySC[wght].ttf",
+      "bytes": 384272,
+      "sha256": "11c816c179b9fd9cd87b81818f75baf0bd676a498803d07a26fa028d725627af"
+    },
+    {
+      "id": "bigshouldersinlinetext",
+      "file": "assets/fonts/bigshouldersinlinetext/font.ttf",
+      "licenseFile": "assets/fonts/bigshouldersinlinetext/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bigshouldersinlinetext/BigShouldersInlineText[wght].ttf",
+      "bytes": 414916,
+      "sha256": "e1da2aa867fb756db228ba6d0e9954e1076706a4eaa9471fee8f255a4c30a13f"
+    },
+    {
+      "id": "bigshouldersinlinetextsc",
+      "file": "assets/fonts/bigshouldersinlinetextsc/font.ttf",
+      "licenseFile": "assets/fonts/bigshouldersinlinetextsc/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bigshouldersinlinetextsc/BigShouldersInlineTextSC[wght].ttf",
+      "bytes": 379488,
+      "sha256": "28ccd62c3931f32c31bb6d34f5338f369a556b92cbb2ba6ec45d748c562c08ed"
+    },
+    {
+      "id": "bigshouldersstencil",
+      "file": "assets/fonts/bigshouldersstencil/font.ttf",
+      "licenseFile": "assets/fonts/bigshouldersstencil/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bigshouldersstencil/BigShouldersStencil[opsz,wght].ttf",
+      "bytes": 329916,
+      "sha256": "758ec880296a8bdaf736a31fc57e90fa16673d8c357efc3c36bdb6582d625f0a"
+    },
+    {
+      "id": "bigshouldersstencildisplay",
+      "file": "assets/fonts/bigshouldersstencildisplay/font.ttf",
+      "licenseFile": "assets/fonts/bigshouldersstencildisplay/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bigshouldersstencildisplay/BigShouldersStencilDisplay[wght].ttf",
+      "bytes": 226508,
+      "sha256": "93bbefb9f3a497fcfeec5d1ac85c4a947a32b8e5bcaf3b7b5efff52f1b11b0e4"
+    },
+    {
+      "id": "bigshouldersstencildisplaysc",
+      "file": "assets/fonts/bigshouldersstencildisplaysc/font.ttf",
+      "licenseFile": "assets/fonts/bigshouldersstencildisplaysc/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bigshouldersstencildisplaysc/BigShouldersStencilDisplaySC[wght].ttf",
+      "bytes": 206484,
+      "sha256": "42e26acf67c9fcda467a38b63f5a7cd022b55aa96bdc4af249ab8058dd1cc3fc"
+    },
+    {
+      "id": "bigshouldersstenciltext",
+      "file": "assets/fonts/bigshouldersstenciltext/font.ttf",
+      "licenseFile": "assets/fonts/bigshouldersstenciltext/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bigshouldersstenciltext/BigShouldersStencilText[wght].ttf",
+      "bytes": 225152,
+      "sha256": "583e3423e62bb853b4970d7b10d44384d179d86e3e96a0bc54103cfbfb96a122"
+    },
+    {
+      "id": "bigshouldersstenciltextsc",
+      "file": "assets/fonts/bigshouldersstenciltextsc/font.ttf",
+      "licenseFile": "assets/fonts/bigshouldersstenciltextsc/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bigshouldersstenciltextsc/BigShouldersStencilTextSC[wght].ttf",
+      "bytes": 205352,
+      "sha256": "970efc1f8eb45174ae6fa7e14aa33449af764dc8f925d296e3b9aa1878b87e74"
+    },
+    {
       "id": "cairo",
       "file": "assets/fonts/cairo/font.ttf",
       "licenseFile": "assets/fonts/cairo/OFL.txt",
