@@ -873,6 +873,102 @@
       "sha256": "970efc1f8eb45174ae6fa7e14aa33449af764dc8f925d296e3b9aa1878b87e74"
     },
     {
+      "id": "bigshoulderstext",
+      "file": "assets/fonts/bigshoulderstext/font.ttf",
+      "licenseFile": "assets/fonts/bigshoulderstext/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bigshoulderstext/BigShouldersText[wght].ttf",
+      "bytes": 218416,
+      "sha256": "fce6c5cf4edec9c9dfb3e7a0f60bef927c881eab72ca17d50fddf4b55f334ed5"
+    },
+    {
+      "id": "bigshoulderstextsc",
+      "file": "assets/fonts/bigshoulderstextsc/font.ttf",
+      "licenseFile": "assets/fonts/bigshoulderstextsc/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bigshoulderstextsc/BigShouldersTextSC[wght].ttf",
+      "bytes": 199120,
+      "sha256": "3f02d35b7776aca0b00a85dae9e6500cbc2c8646c802f330376d089557b6a8d4"
+    },
+    {
+      "id": "bilbo",
+      "file": "assets/fonts/bilbo/font.ttf",
+      "licenseFile": "assets/fonts/bilbo/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bilbo/Bilbo-Regular.ttf",
+      "bytes": 100216,
+      "sha256": "f479505c839db0c7a8be7108d046acca3d409a034b777514241cc6a2f9d818fc"
+    },
+    {
+      "id": "bilboswashcaps",
+      "file": "assets/fonts/bilboswashcaps/font.ttf",
+      "licenseFile": "assets/fonts/bilboswashcaps/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bilboswashcaps/BilboSwashCaps-Regular.ttf",
+      "bytes": 58072,
+      "sha256": "36e0a6d9f33c57797340a65c8789272247f8d2b0b9521a92112eaa13c77a4354"
+    },
+    {
+      "id": "biorhyme",
+      "file": "assets/fonts/biorhyme/font.ttf",
+      "licenseFile": "assets/fonts/biorhyme/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/biorhyme/BioRhyme[wdth,wght].ttf",
+      "bytes": 188500,
+      "sha256": "3ef9bcf73838d59683b4144ddd4687bc9023340ee8e2bec33bc7b3cead65c9f7"
+    },
+    {
+      "id": "biorhymeexpanded",
+      "file": "assets/fonts/biorhymeexpanded/font.ttf",
+      "licenseFile": "assets/fonts/biorhymeexpanded/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/biorhymeexpanded/BioRhymeExpanded-Regular.ttf",
+      "bytes": 100672,
+      "sha256": "e75a7c996c8884d3d26c0823e7cfbf3cf404d27a36ddff715f6dfd95389affa7"
+    },
+    {
+      "id": "birthstone",
+      "file": "assets/fonts/birthstone/font.ttf",
+      "licenseFile": "assets/fonts/birthstone/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/birthstone/Birthstone-Regular.ttf",
+      "bytes": 381092,
+      "sha256": "cd04bb37f03d2e8caebaee2f26b09d3244bab7810fa348d8acb2e6a5228d8783"
+    },
+    {
+      "id": "birthstonebounce",
+      "file": "assets/fonts/birthstonebounce/font.ttf",
+      "licenseFile": "assets/fonts/birthstonebounce/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/birthstonebounce/BirthstoneBounce-Regular.ttf",
+      "bytes": 326712,
+      "sha256": "a03b6146597d467e794fdd4d61178d72f083eb93e9e86040a10530aaa1307ef9"
+    },
+    {
+      "id": "biryani",
+      "file": "assets/fonts/biryani/font.ttf",
+      "licenseFile": "assets/fonts/biryani/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/biryani/Biryani-Regular.ttf",
+      "bytes": 179936,
+      "sha256": "0b846b4f8600e7943a3a86a2f7ce04c20daa7d2cdad74c951edcc8e07c367116"
+    },
+    {
+      "id": "bitcount",
+      "file": "assets/fonts/bitcount/font.ttf",
+      "licenseFile": "assets/fonts/bitcount/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bitcount/Bitcount[CRSV,ELSH,ELXP,slnt,wght].ttf",
+      "bytes": 257212,
+      "sha256": "c7931919e67faa0e9cea2118f47d8f96383c580cc5cb6a3cef9aa1233ba3923e"
+    },
+    {
+      "id": "bitcountgriddouble",
+      "file": "assets/fonts/bitcountgriddouble/font.ttf",
+      "licenseFile": "assets/fonts/bitcountgriddouble/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bitcountgriddouble/BitcountGridDouble[CRSV,ELSH,ELXP,slnt,wght].ttf",
+      "bytes": 168224,
+      "sha256": "8827445e53172735959d8ba11db8442ec5ffc8d8dc1b778781e9b5be5e20ffb2"
+    },
+    {
+      "id": "bitcountgriddoubleink",
+      "file": "assets/fonts/bitcountgriddoubleink/font.ttf",
+      "licenseFile": "assets/fonts/bitcountgriddoubleink/OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/bitcountgriddoubleink/BitcountGridDoubleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+      "bytes": 207728,
+      "sha256": "6da42b0c3bef339d827afcb4f8bf3aa90b780b18cfe752e468771757d5a42c4c"
+    },
+    {
       "id": "cairo",
       "file": "assets/fonts/cairo/font.ttf",
       "licenseFile": "assets/fonts/cairo/OFL.txt",
